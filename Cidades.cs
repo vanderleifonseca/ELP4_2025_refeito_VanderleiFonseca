@@ -1,0 +1,51 @@
+﻿using ProjetoELP4_Paises_2025_Vanderlei_Fonseca;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ProjetoELP4_Paises_2025_Vanderlei_Fonseca
+{
+    internal class Cidades : Pai
+    {
+        protected string cidade;
+        protected string ddd;
+        protected Estados oEstados;  
+
+        public Cidades() : base()
+        {
+            cidade = string.Empty;
+            ddd = string.Empty;
+
+        }
+        public Cidades(int codigo, DateTime datcad, DateTime ultalt, string cidade, string ddd, Estados oEstados) : base(codigo, datcad, ultalt)
+        {
+            this.cidade = cidade;
+            this.ddd = ddd;
+            this.OEstados = oEstados;
+        }
+
+        public Cidades Clone()
+        {
+            return new Cidades(this.codigo, this.datcad, this.ultalt, this.cidade, this.ddd, this.OEstados.Clone());
+        }
+
+        public string Cidade
+        {
+            get => cidade;
+            set => cidade = value;
+        }
+        public string Ddd
+        {
+            get => ddd;
+            set => ddd = value;
+        }
+        public Estados OEstados
+        {
+            get => oEstados;
+            set => oEstados = value;
+        }
+    }
+}
+        
