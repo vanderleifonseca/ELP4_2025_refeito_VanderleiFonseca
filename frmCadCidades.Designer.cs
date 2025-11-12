@@ -31,9 +31,9 @@
             this.lblCidade = new System.Windows.Forms.Label();
             this.lblDDD = new System.Windows.Forms.Label();
             this.lblEstado = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
+            this.txtCidades = new System.Windows.Forms.TextBox();
+            this.txtDDD = new System.Windows.Forms.TextBox();
+            this.txtEstados = new System.Windows.Forms.TextBox();
             this.btnBuscar = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
@@ -65,28 +65,28 @@
             this.lblEstado.TabIndex = 12;
             this.lblEstado.Text = "Estado";
             // 
-            // textBox1
+            // txtCidades
             // 
-            this.textBox1.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.textBox1.Location = new System.Drawing.Point(146, 45);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(176, 22);
-            this.textBox1.TabIndex = 13;
+            this.txtCidades.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
+            this.txtCidades.Location = new System.Drawing.Point(146, 45);
+            this.txtCidades.Name = "txtCidades";
+            this.txtCidades.Size = new System.Drawing.Size(176, 22);
+            this.txtCidades.TabIndex = 13;
             // 
-            // textBox2
+            // txtDDD
             // 
-            this.textBox2.Location = new System.Drawing.Point(356, 45);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(72, 22);
-            this.textBox2.TabIndex = 14;
+            this.txtDDD.Location = new System.Drawing.Point(356, 45);
+            this.txtDDD.Name = "txtDDD";
+            this.txtDDD.Size = new System.Drawing.Size(72, 22);
+            this.txtDDD.TabIndex = 14;
             // 
-            // textBox3
+            // txtEstados
             // 
-            this.textBox3.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.textBox3.Location = new System.Drawing.Point(463, 44);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(167, 22);
-            this.textBox3.TabIndex = 15;
+            this.txtEstados.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
+            this.txtEstados.Location = new System.Drawing.Point(463, 44);
+            this.txtEstados.Name = "txtEstados";
+            this.txtEstados.Size = new System.Drawing.Size(167, 22);
+            this.txtEstados.TabIndex = 15;
             // 
             // btnBuscar
             // 
@@ -102,9 +102,9 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.btnBuscar);
-            this.Controls.Add(this.textBox3);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtEstados);
+            this.Controls.Add(this.txtDDD);
+            this.Controls.Add(this.txtCidades);
             this.Controls.Add(this.lblEstado);
             this.Controls.Add(this.lblDDD);
             this.Controls.Add(this.lblCidade);
@@ -117,9 +117,9 @@
             this.Controls.SetChildIndex(this.lblCidade, 0);
             this.Controls.SetChildIndex(this.lblDDD, 0);
             this.Controls.SetChildIndex(this.lblEstado, 0);
-            this.Controls.SetChildIndex(this.textBox1, 0);
-            this.Controls.SetChildIndex(this.textBox2, 0);
-            this.Controls.SetChildIndex(this.textBox3, 0);
+            this.Controls.SetChildIndex(this.txtCidades, 0);
+            this.Controls.SetChildIndex(this.txtDDD, 0);
+            this.Controls.SetChildIndex(this.txtEstados, 0);
             this.Controls.SetChildIndex(this.btnBuscar, 0);
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -131,9 +131,9 @@
         private System.Windows.Forms.Label lblCidade;
         private System.Windows.Forms.Label lblDDD;
         private System.Windows.Forms.Label lblEstado;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox3;
+        private System.Windows.Forms.TextBox txtCidades;
+        private System.Windows.Forms.TextBox txtDDD;
+        private System.Windows.Forms.TextBox txtEstados;
         private System.Windows.Forms.Button btnBuscar;
     }
 }

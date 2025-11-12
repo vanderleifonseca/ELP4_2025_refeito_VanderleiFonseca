@@ -32,7 +32,6 @@ namespace ProjetoELP4_Paises_2025_Vanderlei_Fonseca
         {
             string aux;
             oFrmCadPaises.ConhecaObj(oPais, aCtrlPaises);
-
             oFrmCadPaises.LimpaTxt();
             oFrmCadPaises.CarregaTxt();
             oFrmCadPaises.BloquearTxt();

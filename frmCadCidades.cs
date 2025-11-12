@@ -10,9 +10,9 @@ namespace ProjetoELP4_Paises_2025_Vanderlei_Fonseca
 {
     public partial class frmCadCidades : ProjetoELP4_Paises_2025_Vanderlei_Fonseca.frmCadastros
     {
-        frmConsultaEstados oFrmConsultaEstados;
         Cidades aCidades;
-        CtrlCidades aCtrlCidades;
+        CtrlEstados aCtrlCidades;
+        frmConsultaEstados oFrmConsultaEstados;
         public frmCadCidades()
         {
             InitializeComponent();
@@ -33,8 +33,8 @@ namespace ProjetoELP4_Paises_2025_Vanderlei_Fonseca
             //if (MessageDlg("Confirma (S/N)") == "S")
 
             aCidades.Codigo = Convert.ToInt32(txtCodigo.Text);
-            //aCidades.Cidade   = txtCidades.Text;
-            //aCidades.Ddd    = txtDdd.Text;
+            aCidades.Cidade   = txtCidades.Text;
+            aCidades.Ddd    = txtDDD.Text;
             aCtrlCidades.Salvar(aCidades);
         }
         public override void CarregaTxt()

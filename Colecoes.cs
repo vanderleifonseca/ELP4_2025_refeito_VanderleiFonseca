@@ -20,7 +20,7 @@ namespace ProjetoELP4_Paises_2025_Vanderlei_Fonseca
             aLista.Add(item);
         }
 
-        public virtual bool Remove(T item)
+        public virtual bool Excluir(T item)
         {
             return aLista.Remove(item);
         }

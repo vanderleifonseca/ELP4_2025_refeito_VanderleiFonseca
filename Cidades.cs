@@ -11,24 +11,25 @@ namespace ProjetoELP4_Paises_2025_Vanderlei_Fonseca
     {
         protected string cidade;
         protected string ddd;
-        protected Estados oEstados;  
+        protected Estados oEstado;  
 
         public Cidades() : base()
         {
             cidade = string.Empty;
             ddd = string.Empty;
+            this.OEstado = new Estados();
 
         }
-        public Cidades(int codigo, DateTime datcad, DateTime ultalt, string cidade, string ddd, Estados oEstados) : base(codigo, datcad, ultalt)
+        public Cidades(int codigo, DateTime datcad, DateTime ultalt, string cidade, string ddd, Estados oEstado) : base(codigo, datcad, ultalt)
         {
             this.cidade = cidade;
             this.ddd = ddd;
-            this.OEstados = oEstados;
+            this.OEstado = oEstado;
         }
 
         public Cidades Clone()
         {
-            return new Cidades(this.codigo, this.datcad, this.ultalt, this.cidade, this.ddd, this.OEstados.Clone());
+            return new Cidades(this.codigo, this.datcad, this.ultalt, this.cidade, this.ddd, this.OEstado.Clone());
         }
 
         public string Cidade
@@ -41,10 +42,10 @@ namespace ProjetoELP4_Paises_2025_Vanderlei_Fonseca
             get => ddd;
             set => ddd = value;
         }
-        public Estados OEstados
+        public Estados OEstado
         {
-            get => oEstados;
-            set => oEstados = value;
+            get => oEstado;
+            set => oEstado = value;
         }
     }
 }

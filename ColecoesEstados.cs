@@ -17,5 +17,14 @@ namespace ProjetoELP4_Paises_2025_Vanderlei_Fonseca
             }
             return null;
         }
+        public override void Imprimir()
+        {
+              foreach (var oEstado in aLista)
+              {
+                Console.WriteLine($"Estado : {oEstado.Estado}");
+                Console.WriteLine($"UF : {oEstado.Uf}");
+                Console.WriteLine($"País : {oEstado.OPais.Pais}");
+            }
+        }
     }
 }
